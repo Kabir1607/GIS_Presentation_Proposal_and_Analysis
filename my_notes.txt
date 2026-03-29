@@ -1,0 +1,5 @@
+What to do: 
+- Figure out what Satilities to use
+    - Look up and get their bands and reseloutions
+        
+- Look into for CLoud Cover: COPERNICUS/S2_CLOUD_PROBABILITY

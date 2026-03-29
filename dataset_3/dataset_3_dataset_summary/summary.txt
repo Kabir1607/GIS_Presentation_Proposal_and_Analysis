@@ -1,0 +1,60 @@
+=== EDA Summary for Dataset 3 ===
+Total rows: 4103
+Total columns: 8
+
+Class Descriptions:
+- AM: ['Alpine Meadows']
+- Agroforest: ['agroforest-10-1-2', 'mixd agro forest 25226']
+- Arecanut Plantation: ['abandoned tamool']
+- Bamboo: ['bamboo', 'bamboo 1226', 'bamboo 2226', 'bamboo 82262', 'Bamboo 212261', 'Bamboo 212262', 'Bamboo 232261']
+- Cardamom: ['Cardamom-19-1-26-1', 'elaichi', 'cardamom 22262']
+- Chilli plantation: ['Chili plantation 212261']
+- DEFO: ['Dense Forests']
+- Dragon Fruit Plantation: ['Dragon Fruit plantation']
+- Fern cover: ['fernland 6226', 'fernland 62262']
+- Grassland: ['grass land']
+- Jhum cropping: ['jhum 211261', 'jhum 12261', 'Jhoom 2226']
+- Jhum fallow: ['jhum-10-1-1', 'Jhoom 1002261', 'Jhoom 11226', 'Jhoom 24226']
+- Landslide: ['landslide 2819']
+- MN: ['Monoculture']
+- Mixed decidous forest: ['mixed decidous forest']
+- Mixed plantation: ['mix plantation 9-1-2']
+- OP: ['Open forests']
+- Oil Palm: ['oil palm 202261', 'Oil Palm 20220262']
+- Orange: ['citrus 1211261', 'Orange 2226', 'Orange plantation 82261', 'orange 232262']
+- Pineapple: ['pineapple 232264']
+- RC: ['Rice cultivation']
+- RW: ['Rivers/water bodies']
+- Rubber plantation: ['Rubber plantation 212261']
+- SB: ['Settlements and built-up areas']
+- SC: ['Shifting cultivation']
+- Tea plantation: ['Tea 21226', 'tea 212262', 'tea 242261', 'tea 242252']
+- Village: ['sango village']
+- bamboo: ['BAMBOO 3122', 'BAMBOO 4126', 'BAMBOO 7121', 'BAMBOO412', 'BAMBOO4121', 'Bamboo', 'bamboo 10121', 'bamboo 3123', 'bamboo 3124', 'bamboo 4124']
+- decidous forest: ['decidous forest 1', 'decidous forest 2', 'decidous forest 3', 'mixed decidous forest 1']
+- deciduous forest: ['DE3CIDOUS 9121']
+- fallow: ['fallow']
+- grassland: ['bamboo 8121', 'grassland', 'grassland 293', 'grassland 294', 'grassland 295', 'grassland 308', 'grassland 307', 'grassland 305', 'grassland 302', 'grassland 303', 'grassland 301', 'grassland 12261', 'grassland 2226']
+- jhum: ['JHUM 301', 'JHUM 3121', 'JHUM 31256', 'JHUM-271', 'jhum 3121217', 'jhum 3122', 'jhum 3123', 'jhum 3125']
+- mixed agriculture: ['AGRI']
+- mixed plantation: ['mixed agriculture']
+- mustard: ['AGR-MUSTARD-2711']
+- oil plam: ['Abango palm Oil', 'Abango Palm Oil', 'Injono Palm Oil', 'Palm Oil', 'oil palm']
+- orange: ['AGRO-ORANGE-2711', 'AGRO-ORANGE-27NOV', 'ORAN 4126']
+- pine: ['PINE 301', 'PINE-30112']
+- pineaple plantation: ['Pineapple 2226', 'pineapple 22262']
+- rubber plantation: ['PLANTATION']
+- scrub: ['wasteland', 'wasteland 296']
+- scrubland: ['scrubland 1']
+- tomato: ['AGR-TOM2811', 'AGR-TOMATO-2511', 'AGR-TOMATO-2711']
+- water: ['water 1']
+
+Null Analysis:
+- S.No: 0 missing
+- GPS ID: 103 missing
+- lat: 0 missing
+- lon: 0 missing
+- class: 0 missing
+- class description: 0 missing
+- date collected: 0 missing
+- location: 103 missing

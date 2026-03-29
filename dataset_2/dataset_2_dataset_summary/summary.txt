@@ -1,0 +1,35 @@
+=== EDA Summary for Dataset 2 ===
+Total rows: 86360
+Total columns: 8
+
+Class Descriptions:
+- AM: ['Alpine Meadows']
+- AR: ['Arecanut plantation', 'Rubber plantation']
+- BMB: ['bamboo', 'bamboo forest', 'Bamboo']
+- BMB-DF: ['bamboo degraded forest']
+- DEFO: ['Dense Forests', 'forest', 'forest pool', 'dense tropical evergreen', 'dense tropical evergreen forest,', 'perennial stream/forest', 'dense tropical evergreen forest', 'temperate forest', 'temperate forest  ', 'Dense tropical forest']
+- DF: ['degraded forest', 'Recently_logged/Degraded']
+- GF: ['grassland, clearing', 'grassy open muddy area', 'open fields', 'open field', 'open grassland, river bank', 'sandy river bed, grassland', 'Tall grassland, sandy river bed', 'Grassy streambank', 'Grassland, river bed']
+- LA: ['landslide,clearing', 'perennial stream/forest', 'landslide, open patch', 'Exposed landslide']
+- MN: ['Monoculture']
+- OP: ['Open forests', 'more open forest, canopy gaps']
+- PR: ['Unlogged/Primary']
+- PTR: ['pakke tiger reserve']
+- RC: ['Rice cultivation', 'cultivation, clearing', 'cultivation', 'cultivation, village']
+- RD: ['road camp', 'roads']
+- RP: ['Rubber plantation']
+- RW: ['Rivers/water bodies', 'river bodies', 'river bank', 'stream', 'open area, river bank', 'sandy, rocky river bed', 'rocky river bed', 'campsite, small stream', 'perennial stream', 'river and water bodies', 'river/water bodies']
+- SB: ['Settlements and built-up areas', 'settlements and build-up areas', 'edge', 'settlement', 'settlement, cultivation', 'cultivation', 'settlement and built-up areas']
+- SC: ['Shifting cultivation', 'cultivation, clearing', 'clearing', 'cultivation', 'jhum kheti with fallows']
+- SF: ['Old_logged_25/Secondary', 'Old_logged_50/Secondary', 'secondary forest', 'Secondary Bamboo forest']
+- SN: ['alpine and snow, subalpine']
+
+Null Analysis:
+- SNo: 0 missing
+- GPS ID: 43165 missing
+- lat: 43181 missing
+- lon: 43181 missing
+- class: 43180 missing
+- class description: 43180 missing
+- date collected: 43202 missing
+- location: 43180 missing

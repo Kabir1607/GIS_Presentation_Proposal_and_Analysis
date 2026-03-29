@@ -1,0 +1,46 @@
+# LULC Dataset Evaluation & EDA Report
+
+## 1. Subset Relationships & Data Content
+After comparing the row counts and class distributions across all 4 datasets, the following relationships exist:
+
+*   **Dataset 1 (43,188 rows)**: Highly imbalanced natural distribution dataset. Columns include: SNo, GPS ID, lat, lon, class, class description, date collected, location.
+*   **Dataset 2 (86,360 rows)**: This is a **superset of Dataset 1**. Interestingly, it contains exactly double the rows of Dataset 1 minus 16, but its *labeled* class counts (e.g., 12,237 'RC', 11,106 'SC') match Dataset 1 perfectly. This indicates Dataset 2 contains ~43k rows of either duplicate pseudo-absence points or unlabeled data instances used for semi-supervised tasks.
+*   **Dataset 3 (4,103 rows)**: A completely distinct, **perfectly balanced dataset**. The major classes (DEFO, SC, MN, OP, RC, RW, SB, AM) have exactly 500 samples each.
+*   **Dataset 4 (90,471 rows)**: This is the **ultimate superset**. It merges the data from Dataset 2 and Dataset 3 (86,360 + 4,103 ≈ 90,471).
+
+## 2. Class Distributions & Descriptions (EDA Summary)
+The datasets use shorthand codes mapped to broader land-use classes:
+*   **RC**: Rice cultivation (Dominant class in Dataset 1 & 2)
+*   **SC**: Shifting cultivation / Jhum (Highly prevalent)
+*   **MN**: Monoculture
+*   **RW**: Rivers / water bodies / sandy river bed / stream
+*   **SB**: Settlements and built-up areas
+*   **DEFO/DF**: Dense Forests / Degraded Forest / Temperate Forest
+*   **OP**: Open forests / canopy gaps
+*   **AM**: Alpine Meadows
+*   **BMB / BMB-DF**: Bamboo / Bamboo degraded forest
+*   **PTR**: Pakke tiger reserve
+*   **SF / PR**: Secondary Forest / Primary (Unlogged)
+*   **GF**: Grassland / open muddy area
+*   **RD**: Roads / camps
+*   **RP / AR**: Rubber / Arecanut plantation
+*   **LA**: Landslide / exposed clearing
+*   **SN**: Alpine and snow / subalpine
+
+*Detailed class breakdowns and visuals are located in each `dataset_x/dataset_x_dataset_summary` and `dataset_x/dataset_x_visuals` folder.*
+
+## 3. Remote Sensing, ML Analysis, & LULC Suitability
+Given their distributions, the datasets serve specific modeling roles in the LULC pipeline:
+
+*   **Dataset 3 (The Balanced Set)**:
+    *   **Use Case**: Initial base-learner training (e.g., Random Forests or SVMs).
+    *   **ML Purpose**: Prevents majority-class bias. Because the background ecosystem is heavily biased towards Rice Cultivation (RC) and Shifting Cultivation (SC), an imbalanced dataset would cause the model to over-predict those classes. Perfect class stratification (500 per class) ensures the model safely learns spectral boundaries for minor classes like Alpine Meadows (AM).
+*   **Dataset 1 (The Natural Distribution Set)**:
+    *   **Use Case**: Test/Validation Set or Probability Calibration.
+    *   **ML Purpose**: Represents the true prior probabilities of the region. A model trained on Dataset 3 should be evaluated on Dataset 1 to ensure its thresholding works correctly in out-of-distribution real-world scenarios.
+*   **Dataset 2 (The Unlabeled / Augmented Set)**:
+    *   **Use Case**: Semi-supervised Learning or Adversarial Validation.
+    *   **ML Purpose**: The extra ~43k rows without primary labels can be grouped for Teacher-Student pseudo-labeling or used in Spatial Cross-Validation (Moran's I/kNNDM) feature extraction.
+*   **Dataset 4 (The Global Superset)**:
+    *   **Use Case**: Complex Ensembles, Neural Networks, and Embedding integration (e.g., Gemini Embedding 2 / AEF V1).
+    *   **ML Purpose**: Deep learning requires maximum scale to capture multi-modal variance. Dataset 4 provides the highest volume of geographical coordinates, giving ViTs/CNNs the varied spectral data they need to learn structural dependencies.
