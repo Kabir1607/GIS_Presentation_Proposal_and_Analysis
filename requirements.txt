@@ -1,0 +1,32 @@
+# ==========================================
+# Google Earth Engine & Auth Stack
+# ==========================================
+earthengine-api
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+
+# ==========================================
+# Core Data Exploration & Plotting
+# ==========================================
+pandas
+numpy
+matplotlib
+seaborn
+folium
+tqdm
+
+# ==========================================
+# Core Machine Learning (Classification)
+# ==========================================
+scikit-learn
+xgboost
+lightgbm
+
+# ==========================================
+# Geospatial specific libraries 
+# ==========================================
+geopandas
+rasterio
+shapely

@@ -1,5 +1,39 @@
 What to do: 
 - Figure out what Satilities to use
     - Look up and get their bands and reseloutions
-        
-- Look into for CLoud Cover: COPERNICUS/S2_CLOUD_PROBABILITY
+
+- Look into for CLoud Cover: COPERNICUS/S2_CLOUD_PROBABILITY 
+
+Primary Optical & Radar Sensors
+
+    Landsat Surface Reflectance (Landsat 8 & 9 for modern data; Landsat 5 & 7 for historical backcasting)
+
+    Sentinel-2 Harmonized Surface Reflectance (Specifically including Red-Edge bands B5, B6, B7, B8A)
+
+    Sentinel-1 Synthetic Aperture Radar (SAR)
+
+Embeddings & Deep Features
+
+    Google Satellite Embedding V1 (GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL)
+
+    Dynamic World V1 (GOOGLE/DYNAMICWORLD/V1) - Suggested as a monthly workaround
+
+Topography & Structure
+
+    ALOS AW3D30 DEM (JAXA/ALOS/AW3D30/V3_2)
+
+    NASADEM (NASA/NASADEM_HGT/001)
+
+    Global Canopy Height (users/nlang/FCH_2020 or similar GEDI-derived models)
+
+Climate & Illumination
+
+    CHIRPS Daily/Pentad Precipitation
+
+    Global Precipitation Measurement / GPM (NASA/GPM_L3/IMERG_V06)
+
+    ERA5-Land Hourly Data (ECMWF/ERA5_LAND/HOURLY) - For Surface Solar Radiation Downwards
+
+Anthropogenic / Settlement
+
+    VIIRS Nighttime Day/Night Band (NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG)

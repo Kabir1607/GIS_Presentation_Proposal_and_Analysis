@@ -1,0 +1,806 @@
+================================================================================
+EARTH ENGINE DATASETS METADATA REPORT
+================================================================================
+
+--- LANDSAT/LC08/C02/T1_L2 ---
+Type: IMAGE_COLLECTION
+Selected Properties:
+  - date_range: [1365638400000, 1654560000000]
+  - description: <p>This dataset contains atmospherically corrected
+surface reflectance and land surface temperature derived from the data
+produced by the Landsat 8 OLI/TIRS sensors.
+These images contain 5 visible and near-infrared (VNIR) bands and
+2 short-wave infrared (SWIR) bands processed to orthorectified surface
+reflectance, and one thermal infrared (TIR) band processed to orthorectified
+surface temperature. They also contain intermediate bands used in
+calculation of the ST products, as well as QA bands.</p><p>Landsat 8 SR products are created with the Land Surface Reflectance Code
+(LaSRC). All Collection 2 ST products are created with a single-channel
+algorithm jointly created by the Rochester Institute of Technology (RIT) and
+National Aeronautics and Space Administration (NASA)
+Jet Propulsion Laboratory (JPL).</p><p>Strips of collected data are packaged into overlapping &quot;scenes&quot; covering approximately
+170km x 183km using a <a href="https://landsat.gsfc.nasa.gov/about/worldwide-reference-system">standardized reference grid</a>.</p><p>Some assets have only SR data, in which case ST bands are present but empty.
+For assets with both ST and SR bands, &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SP&#39;.
+For assets with only SR bands, &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;.</p><p><a href="/earth-engine/guides/landsat">Additional documentation and usage examples.</a></p><p>Data provider notes:</p><ul><li><p>Data products must contain both optical and thermal data to be
+successfully processed to surface temperature, as ASTER NDVI is
+required to temporally adjust the ASTER GED product to the target Landsat
+scene. Therefore, night time acquisitions cannot be processed to
+surface temperature.</p></li><li><p>A known error exists in the surface temperature retrievals relative
+to clouds and possibly cloud shadows. The characterization of these
+issues has been documented by
+<a href="https://doi.org/10.3390/rs61111244">Cook et al., (2014)</a>.</p></li></ul><p><b>Provider: <a href="https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collection-2-level-2-science-products">USGS</a></b><br><p><b>Resolution</b><br>30 meters
+</p><p><b>Revisit Interval</b><br>
+  16 days
+</p><p><b>Bands</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Units</th><th scope="col">Min</th><th scope="col">Max</th><th scope="col">Scale</th><th scope="col">Offset</th><th scope="col">Wavelength</th><th scope="col">Description</th></tr><tr><td>SR_B1</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>0.435-0.451 &mu;m</td><td><p>Band 1 (ultra blue, coastal aerosol) surface reflectance</p></td></tr><tr><td>SR_B2</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>0.452-0.512 &mu;m</td><td><p>Band 2 (blue) surface reflectance</p></td></tr><tr><td>SR_B3</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>0.533-0.590 &mu;m</td><td><p>Band 3 (green) surface reflectance</p></td></tr><tr><td>SR_B4</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>0.636-0.673 &mu;m</td><td><p>Band 4 (red) surface reflectance</p></td></tr><tr><td>SR_B5</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>0.851-0.879 &mu;m</td><td><p>Band 5 (near infrared) surface reflectance</p></td></tr><tr><td>SR_B6</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>1.566-1.651 &mu;m</td><td><p>Band 6 (shortwave infrared 1) surface reflectance</p></td></tr><tr><td>SR_B7</td><td></td><td>
+          1
+</td><td>
+          65455
+</td><td>2.75e-05</td><td>-0.2</td><td>2.107-2.294 &mu;m</td><td><p>Band 7 (shortwave infrared 2) surface reflectance</p></td></tr><tr><td>SR_QA_AEROSOL</td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Aerosol attributes</p></td></tr><tr><td colspan=100>
+      Bitmask for SR_QA_AEROSOL
+<ul><li>
+          Bit 0: Fill
+<ul></ul></li><li>
+          Bit 1: Aerosol retrieval - valid
+<ul></ul></li><li>
+          Bit 2: Water pixel
+<ul></ul></li><li>
+          Bit 3: Unused
+<ul></ul></li><li>
+          Bit 4: Unused
+<ul></ul></li><li>
+          Bit 5: Interpolated Aerosol
+<ul></ul></li><li>
+          Bits 6-7: Aerosol Level
+<ul><li>0: Climatology</li><li>1: Low</li><li>2: Medium</li><li>3: High</li></ul></li></ul></td></tr><tr><td>ST_B10</td><td>Kelvin</td><td>
+          0
+</td><td>
+          65535
+</td><td>0.00341802</td><td>149</td><td>10.60-11.19 &mu;m</td><td><p>Band 10 surface temperature.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_ATRAN</td><td></td><td>
+          0
+</td><td>
+          10000
+</td><td>0.0001</td><td></td><td></td><td><p>Atmospheric Transmittance.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_CDIST</td><td>km</td><td>
+          0
+</td><td>
+          24000
+</td><td>0.01</td><td></td><td></td><td><p>Pixel distance to cloud.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_DRAD</td><td>W/(m^2*sr*um)/ DN</td><td>
+          0
+</td><td>
+          28000
+</td><td>0.001</td><td></td><td></td><td><p>Downwelled Radiance.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_EMIS</td><td></td><td>
+          0
+</td><td>
+          10000
+</td><td>0.0001</td><td></td><td></td><td><p>Emissivity of Band 10 estimated from ASTER GED.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_EMSD</td><td></td><td>
+          0
+</td><td>
+          10000
+</td><td>0.0001</td><td></td><td></td><td><p>Emissivity standard deviation.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_QA</td><td>K</td><td>
+          0
+</td><td>
+          32767
+</td><td>0.01</td><td></td><td></td><td><p>Uncertainty of the Surface Temperature band.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_TRAD</td><td>W/(m^2*sr*um)/ DN</td><td>
+          0
+</td><td>
+          22000
+</td><td>0.001</td><td></td><td></td><td><p>Thermal band converted to radiance.
+If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>ST_URAD</td><td>W/(m^2*sr*um)/ DN</td><td>
+          0
+</td><td>
+          28000
+</td><td>0.001</td><td></td><td></td><td><p>Upwelled Radiance. If &#39;PROCESSING_LEVEL&#39; is set to &#39;L2SR&#39;, this band is fully masked out.</p></td></tr><tr><td>QA_PIXEL</td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Pixel quality attributes generated from the CFMASK algorithm.</p></td></tr><tr><td colspan=100>
+      Bitmask for QA_PIXEL
+<ul><li>
+          Bit 0: Fill
+<ul></ul></li><li>
+          Bit 1: Dilated Cloud
+<ul></ul></li><li>
+          Bit 2: Cirrus (high confidence)
+<ul></ul></li><li>
+          Bit 3: Cloud
+<ul></ul></li><li>
+          Bit 4: Cloud Shadow
+<ul></ul></li><li>
+          Bit 5: Snow
+<ul></ul></li><li>
+          Bit 6: Clear
+<ul><li>0: Cloud or Dilated Cloud bits are set</li><li>1: Cloud and Dilated Cloud bits are not set</li></ul></li><li>
+          Bit 7: Water
+<ul></ul></li><li>
+          Bits 8-9: Cloud Confidence
+<ul><li>0: None</li><li>1: Low</li><li>2: Medium</li><li>3: High</li></ul></li><li>
+          Bits 10-11: Cloud Shadow Confidence
+<ul><li>0: None</li><li>1: Low</li><li>2: Medium</li><li>3: High</li></ul></li><li>
+          Bits 12-13: Snow/Ice Confidence
+<ul><li>0: None</li><li>1: Low</li><li>2: Medium</li><li>3: High</li></ul></li><li>
+          Bits 14-15: Cirrus Confidence
+<ul><li>0: None</li><li>1: Low</li><li>2: Medium</li><li>3: High</li></ul></li></ul></td></tr><tr><td>QA_RADSAT</td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Radiometric saturation QA</p></td></tr><tr><td colspan=100>
+      Bitmask for QA_RADSAT
+<ul><li>
+          Bit 0: Band 1 data saturated
+<ul></ul></li><li>
+          Bit 1: Band 2 data saturated
+<ul></ul></li><li>
+          Bit 2: Band 3 data saturated
+<ul></ul></li><li>
+          Bit 3: Band 4 data saturated
+<ul></ul></li><li>
+          Bit 4: Band 5 data saturated
+<ul></ul></li><li>
+          Bit 5: Band 6 data saturated
+<ul></ul></li><li>
+          Bit 6: Band 7 data saturated
+<ul></ul></li><li>
+          Bit 7: Unused
+<ul></ul></li><li>
+          Bit 8: Band 9 data saturated
+<ul></ul></li><li>
+          Bit 9: Unused
+<ul></ul></li><li>
+          Bit 10: Unused
+<ul></ul></li><li>
+          Bit 11: Terrain occlusion
+<ul></ul></li></ul></td></tr></table><p><b>Image Properties</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Description</th></tr><tr><td>ALGORITHM_SOURCE_SURFACE_REFLECTANCE</td><td>STRING</td><td><p>Name and version of the surface reflectance algorithm.</p></td></tr><tr><td>ALGORITHM_SOURCE_SURFACE_TEMPERATURE</td><td>STRING</td><td><p>Name and version of the surface temperature algorithm.</p></td></tr><tr><td>CLOUD_COVER</td><td>DOUBLE</td><td><p>Percentage cloud cover (0-100), -1 = not calculated.</p></td></tr><tr><td>CLOUD_COVER_LAND</td><td>DOUBLE</td><td><p>Percentage cloud cover over land (0-100), -1 = not calculated.</p></td></tr><tr><td>COLLECTION_CATEGORY</td><td>STRING</td><td><p>Scene collection category, &quot;T1&quot; or &quot;T2&quot;.</p></td></tr><tr><td>DATA_SOURCE_AIR_TEMPERATURE</td><td>STRING</td><td><p>Air temperature data source.</p></td></tr><tr><td>DATA_SOURCE_ELEVATION</td><td>STRING</td><td><p>Elevation data source.</p></td></tr><tr><td>DATA_SOURCE_OZONE</td><td>STRING</td><td><p>Ozone data source.</p></td></tr><tr><td>DATA_SOURCE_PRESSURE</td><td>STRING</td><td><p>Pressure data source.</p></td></tr><tr><td>DATA_SOURCE_REANALYSIS</td><td>STRING</td><td><p>Reanalysis data source.</p></td></tr><tr><td>DATA_SOURCE_TIRS_STRAY_LIGHT_CORRECTION</td><td>STRING</td><td><p>TIRS stray light correction data source.</p></td></tr><tr><td>DATA_SOURCE_WATER_VAPOR</td><td>STRING</td><td><p>Water vapor data source.</p></td></tr><tr><td>DATE_PRODUCT_GENERATED</td><td>DOUBLE</td><td><p>Timestamp of the date when the product was generated.</p></td></tr><tr><td>EARTH_SUN_DISTANCE</td><td>DOUBLE</td><td><p>Earth-Sun distance (AU).</p></td></tr><tr><td>EPHEMERIS_TYPE</td><td>STRING</td><td><p>Identifier to inform the user of the orbital ephemeris type used:
+&quot;DEFINITIVE&quot; or &quot;PREDICTIVE&quot;. If the field is not present, the user should
+assume &quot;PREDICTIVE&quot;.</p></td></tr><tr><td>GEOMETRIC_RMSE_MODEL</td><td>DOUBLE</td><td><p>Combined RMSE (Root Mean Square Error) of the geometric
+residuals (meters) in both across-track and along-track
+directions.</p></td></tr><tr><td>GEOMETRIC_RMSE_MODEL_X</td><td>DOUBLE</td><td><p>RMSE (Root Mean Square Error) of the geometric residuals (meters)
+measured on the GCPs (Ground Control Points) used in geometric
+precision correction in the across-track direction.</p></td></tr><tr><td>GEOMETRIC_RMSE_MODEL_Y</td><td>DOUBLE</td><td><p>RMSE (Root Mean Square Error) of the geometric residuals (meters)
+measured on the GCPs (Ground Control Points) used in geometric
+precision correction in the along-track direction.</p></td></tr><tr><td>GEOMETRIC_RMSE_VERIFY</td><td>DOUBLE</td><td><p>RMSE of the geometric residuals (meters) measured on the
+terrain-corrected product independently using GLS2000.</p></td></tr><tr><td>GROUND_CONTROL_POINTS_MODEL</td><td>DOUBLE</td><td><p>Number of GCPs used in the precision correction process.
+This parameter is only present if the PROCESSING_LEVEL is L1TP.</p></td></tr><tr><td>GROUND_CONTROL_POINTS_VERIFY</td><td>DOUBLE</td><td><p>Number of GCPs (Ground Control Points) used in the verification
+of the terrain corrected product.</p></td></tr><tr><td>GROUND_CONTROL_POINTS_VERSION</td><td>DOUBLE</td><td><p>GCP dataset version used in the precision correction process. This
+parameter is only present if the PROCESSING_LEVEL is L1TP.</p></td></tr><tr><td>IMAGE_QUALITY_OLI</td><td>INT</td><td><p>Image quality of the OLI bands.
+1 = worst, 9 = best, 0 = quality not calculated.
+For Landsat 8, this parameter is adjusted downward for
+scenes collected using the lower 12 bits from the OLI sensor
+(TRUNCATION_OLI = &quot;LOWER&quot;).</p></td></tr><tr><td>IMAGE_QUALITY_TIRS</td><td>INT</td><td><p>Image quality of the TIRS bands.
+1 = worst, 9 = best, 0 = quality not calculated.
+It is also adjusted downward for scenes processed with
+&quot;SWITCHED&quot; for the TIRS_SSM_POSITION_STATUS value.</p></td></tr><tr><td>L1_DATE_PRODUCT_GENERATED</td><td>STRING</td><td><p>Product generation date for the corresponding L1 product.</p></td></tr><tr><td>L1_LANDSAT_PRODUCT_ID</td><td>STRING</td><td><p>Landsat Product Identifier for the corresponding L1 product.</p></td></tr><tr><td>L1_PROCESSING_LEVEL</td><td>STRING</td><td><p>Processing Level for the corresponding L1 product.</p></td></tr><tr><td>L1_PROCESSING_SOFTWARE_VERSION</td><td>STRING</td><td><p>Processing software version for the corresponding L1 product.</p></td></tr><tr><td>LANDSAT_PRODUCT_ID</td><td>STRING</td><td><p>Landsat Product Identifier</p></td></tr><tr><td>LANDSAT_SCENE_ID</td><td>STRING</td><td><p>Short Landsat Scene Identifier</p></td></tr><tr><td>PROCESSING_LEVEL</td><td>STRING</td><td><p>&quot;L2SP&quot; when both SR and LST bands are present, or &quot;L2SR&quot; when only
+SR bands are present.</p></td></tr><tr><td>PROCESSING_SOFTWARE_VERSION</td><td>STRING</td><td><p>The processing software version that created the product.</p></td></tr><tr><td>ROLL_ANGLE</td><td>DOUBLE</td><td><p>The amount of spacecraft roll angle at the scene center. The roll value is
+given in the Yaw Steering Frame (YSF) reference, whose x-axis is
+aligned with the instantaneous ground track velocity vector. Rolls about
+this x-axis go by the right-hand rule: a positive roll results in the
+instruments pointing to the left of the ground track, while a negative
+roll results in the instrument pointing to the right.</p></td></tr><tr><td>SCENE_CENTER_TIME</td><td>STRING</td><td><p>Time of the observations as in ISO 8601 string.</p></td></tr><tr><td>SENSOR_ID</td><td>STRING</td><td><p>Name of the sensor.</p></td></tr><tr><td>SPACECRAFT_ID</td><td>STRING</td><td><p>Name of the spacecraft.</p></td></tr><tr><td>SUN_AZIMUTH</td><td>DOUBLE</td><td><p>Sun azimuth angle in degrees for the image center location at the
+image center acquisition time. A positive value indicates angles to the
+east or clockwise from the north. A negative value indicates angles to
+the west or counterclockwise from the north.</p></td></tr><tr><td>SUN_ELEVATION</td><td>DOUBLE</td><td><p>Sun elevation angle in degrees for the image center location at the
+image center acquisition time. A positive value indicates a daytime
+scene. A negative value indicates a nighttime scene.
+Note: For reflectance calculation, the sun zenith angle is needed,
+which is 90 - sun elevation angle.</p></td></tr><tr><td>TARGET_WRS_PATH</td><td>INT</td><td><p>Nearest WRS-2 path to the Line-ofSight (LOS) scene center of the image.</p></td></tr><tr><td>TARGET_WRS_ROW</td><td>INT</td><td><p>Nearest WRS-2 row to the LOS scene center of the image. Rows 880-889
+are reserved for the north pole and 990-999 are reserved for the south
+pole, where WRS-2 is not defined.</p></td></tr><tr><td>TEMPERATURE_MAXIMUM_BAND_ST_B10</td><td>DOUBLE</td><td><p>Maximum achievable temperature value for Band 10.</p></td></tr><tr><td>TEMPERATURE_MINIMUM_BAND_ST_B10</td><td>DOUBLE</td><td><p>Minimum achievable temperature value for Band 10.</p></td></tr><tr><td>TIRS_SSM_MODEL</td><td>STRING</td><td><p>Indicates how the Landsat 8 TIRS Scene Select Mirror (SSM) position
+was determined.</p><ul><li><p>&quot;FINAL&quot; indicates final estimated encoder values generated after
+the switch event.</p></li><li><p>&quot;ACTUAL&quot; indicates actual encoder values.</p></li></ul></td></tr><tr><td>TIRS_SSM_POSITION_STATUS</td><td>STRING</td><td><ul><li><p>&quot;NOMINAL&quot; indicates the SSM was functioning normally for this scene.</p></li><li><p>&quot;SWITCHED&quot; indicates the SSM switched operating modes in the scene and
+may have TIRS image quality issues, which directly impact the
+IMAGE_QUALITY_TIRS value.</p></li><li><p>&quot;ESTIMATED&quot; indicates the SSM position was estimated, which may not be
+as accurate as the &quot;NOMINAL&quot; status.</p></li></ul></td></tr><tr><td>TRUNCATION_OLI</td><td>STRING</td><td><ul><li><p>&quot;LOWER&quot; indicates that the lower 12 bits were used.</p></li><li><p>&quot;UPPER&quot; indicates the upper 12 bits were used.</p></li></ul><p>The normal truncation mode is &quot;UPPER&quot;.</p></td></tr><tr><td>WRS_PATH</td><td>INT</td><td><p>WRS path number of scene.</p></td></tr><tr><td>WRS_ROW</td><td>INT</td><td><p>WRS row number of scene.</p></td></tr></table><p><b>Terms of Use</b><br><p>Landsat datasets are federally created data
+and therefore reside in the public domain and may be used, transferred, or reproduced without copyright restriction.</p><p>Acknowledgement or credit of the USGS as data source should be provided
+by including a line of text citation such as the example shown below.</p><p>(Product, Image, Photograph, or Dataset Name) courtesy of
+the U.S. Geological Survey</p><p>Example: Landsat-7 image courtesy of the U.S. Geological Survey</p><p>See the
+<a href="https://www.usgs.gov/information-policies-and-instructions/usgs-visual-identity-system">USGS Visual Identity System Guidance</a>
+for further details on proper citation and acknowledgement of USGS products.</p><style>
+  table.eecat {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 13px;
+  }
+  table.eecat td, tr, th {
+  text-align: left; vertical-align: top;
+  border: 1px solid gray; padding: 3px;
+  }
+  td.nobreak { white-space: nowrap; }
+</style>
+  - keywords: ['cfmask', 'cloud', 'fmask', 'global', 'l8sr', 'landsat', 'lasrc', 'lst', 'reflectance', 'sr', 'usgs']
+  - period: 0
+  - product_tags: ['global', 'sr', 'reflectance', 'l8sr', 'lst', 'cloud', 'lasrc', 'fmask', 'cfmask', 'lc08']
+  - provider: USGS
+  - provider_url: https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collection-2-level-2-science-products
+  - sample: https://mw1.google.com/ges/dd/images/LANDSAT_SR_sample.png
+  - source_tags: ['landsat', 'usgs']
+  - tags: ['cfmask', 'cloud', 'fmask', 'global', 'l8sr', 'landsat', 'lasrc', 'lst', 'reflectance', 'sr', 'usgs']
+  - thumb: https://mw1.google.com/ges/dd/images/LANDSAT_SR_thumb.png
+  - title: USGS Landsat 8 Level 2, Collection 2, Tier 1
+  - type_name: ImageCollection
+  - visualization_0_bands: SR_B4,SR_B3,SR_B2
+  - visualization_0_max: 30000.0
+  - visualization_0_min: 0.0
+  - visualization_0_name: True Color (432)
+  - visualization_1_bands: SR_B5,SR_B4,SR_B3
+  - visualization_1_max: 30000.0
+  - visualization_1_min: 0.0
+  - visualization_1_name: Near Infrared (543)
+  - visualization_2_bands: SR_B7,SR_B5,SR_B3
+  - visualization_2_max: 30000.0
+  - visualization_2_min: 0.0
+  - visualization_2_name: Shortwave Infrared (753)
+
+--- LANDSAT/LC09/C02/T1_L2 ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- COPERNICUS/S2_SR_HARMONIZED ---
+Type: IMAGE_COLLECTION
+Selected Properties:
+  - date_range: [1490659200000, 1647907200000]
+  - description: <p>Sentinel-2 is a wide-swath, high-resolution, multi-spectral
+imaging mission supporting Copernicus Land Monitoring studies,
+including the monitoring of vegetation, soil and water cover,
+as well as observation of inland waterways and coastal areas.</p><p>The Sentinel-2 L2 data are downloaded from scihub. They were
+computed by running sen2cor. WARNING: ESA did not produce L2 data
+for all L1 assets, and earlier L2 coverage is not global.</p><p>The assets contain
+12 UINT16 spectral bands representing SR scaled by 10000 (unlike in L1 data,
+there is no B10). There are also several more L2-specific bands (see band
+list for details). See the
+<a href="https://sentinel.esa.int/documents/247904/685211/Sentinel-2_User_Handbook">Sentinel-2 User Handbook</a>
+for details. In addition, three QA bands are present where one
+(QA60) is a bitmask band with cloud mask information. For more
+details, <a href="https://sentinel.esa.int/web/sentinel/technical-guides/sentinel-2-msi/level-1c/cloud-masks">see the full explanation of how cloud masks are computed.</a></p><p>EE asset ids for Sentinel-2 L2 assets have the following format:
+COPERNICUS/S2_SR/20151128T002653_20151128T102149_T56MNN. Here the
+first numeric part represents the sensing date and time, the
+second numeric part represents the product generation date and
+time, and the final 6-character string is a unique granule identifier
+indicating its UTM grid reference (see <a href="https://en.wikipedia.org/wiki/Military_Grid_Reference_System">MGRS</a>).</p><p>Clouds can be removed by using
+<a href="COPERNICUS_S2_CLOUD_PROBABILITY">COPERNICUS/S2_CLOUD_PROBABILITY</a>.
+See
+<a href="https://developers.google.com/earth-engine/tutorials/community/sentinel-2-s2cloudless">this tutorial</a>
+explaining how to apply the cloud mask.</p><p>For more details on Sentinel-2 radiometric resolution, <a href="https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/resolutions/radiometric">see this page</a>.</p><p><b>Provider: <a href="https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/product-types/level-2a">European Union/ESA/Copernicus</a></b><br><p><b>Revisit Interval</b><br>
+  5 days
+</p><p><b>Bands</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Description</th></tr><tr><td>B1</td><td><p>Aerosols</p></td></tr><tr><td>B2</td><td><p>Blue</p></td></tr><tr><td>B3</td><td><p>Green</p></td></tr><tr><td>B4</td><td><p>Red</p></td></tr><tr><td>B5</td><td><p>Red Edge 1</p></td></tr><tr><td>B6</td><td><p>Red Edge 2</p></td></tr><tr><td>B7</td><td><p>Red Edge 3</p></td></tr><tr><td>B8</td><td><p>NIR</p></td></tr><tr><td>B8A</td><td><p>Red Edge 4</p></td></tr><tr><td>B9</td><td><p>Water vapor</p></td></tr><tr><td>B11</td><td><p>SWIR 1</p></td></tr><tr><td>B12</td><td><p>SWIR 2</p></td></tr><tr><td>AOT</td><td><p>Aerosol Optical Thickness</p></td></tr><tr><td>WVP</td><td><p>Water Vapor Pressure. The height the water would occupy if the vapor were condensed into
+liquid and spread evenly across the column.</p></td></tr><tr><td>SCL</td><td><p>Scene Classification Map (The &quot;No Data&quot; value of 0 is masked out)</p></td></tr><tr><td>TCI_R</td><td><p>True Color Image, Red channel</p></td></tr><tr><td>TCI_G</td><td><p>True Color Image, Green channel</p></td></tr><tr><td>TCI_B</td><td><p>True Color Image, Blue channel</p></td></tr><tr><td>MSK_CLDPRB</td><td><p>Cloud Probability Map (missing in some products)</p></td></tr><tr><td>MSK_SNWPRB</td><td><p>Snow Probability Map (missing in some products)</p></td></tr><tr><td>QA10</td><td><p>Always empty</p></td></tr><tr><td>QA20</td><td><p>Always empty</p></td></tr><tr><td>QA60</td><td><p>Cloud mask</p></td></tr><tr><td colspan=100>
+      Bitmask for QA60
+<ul><li>
+          Bit 10: Opaque clouds
+<ul><li>0: No opaque clouds</li><li>1: Opaque clouds present</li></ul></li><li>
+          Bit 11: Cirrus clouds
+<ul><li>0: No cirrus clouds</li><li>1: Cirrus clouds present</li></ul></li></ul></td></tr></table><p><b>Image Properties</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Description</th></tr><tr><td>AOT_RETRIEVAL_ACCURACY</td><td>DOUBLE</td><td><p>Accuracy of Aerosol Optical thickness model</p></td></tr><tr><td>CLOUDY_PIXEL_PERCENTAGE</td><td>DOUBLE</td><td><p>Granule-specific cloudy pixel percentage taken from the original metadata</p></td></tr><tr><td>CLOUD_COVERAGE_ASSESSMENT</td><td>DOUBLE</td><td><p>Cloudy pixel percentage for the whole archive that
+contains this granule. Taken from the original metadata</p></td></tr><tr><td>CLOUDY_SHADOW_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as cloud shadow</p></td></tr><tr><td>DARK_FEATURES_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as dark features or shadows</p></td></tr><tr><td>DATASTRIP_ID</td><td>STRING</td><td><p>Unique identifier of the datastrip Product Data Item (PDI)</p></td></tr><tr><td>DATATAKE_IDENTIFIER</td><td>STRING</td><td><p>Uniquely identifies a given Datatake. The ID contains
+the Sentinel-2 satellite, start date and time, absolute orbit
+number, and processing baseline.</p></td></tr><tr><td>DATATAKE_TYPE</td><td>STRING</td><td><p>MSI operation mode</p></td></tr><tr><td>DEGRADED_MSI_DATA_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of degraded MSI and ancillary data</p></td></tr><tr><td>FORMAT_CORRECTNESS</td><td>STRING</td><td><p>Synthesis of the On-Line Quality Control (OLQC) checks
+performed at granule (Product_Syntax) and datastrip (Product
+Syntax and DS_Consistency) levels</p></td></tr><tr><td>GENERAL_QUALITY</td><td>STRING</td><td><p>Synthesis of the OLQC checks performed at the datastrip level (Relative_Orbit_Number)</p></td></tr><tr><td>GENERATION_TIME</td><td>DOUBLE</td><td><p>Product generation time</p></td></tr><tr><td>GEOMETRIC_QUALITY</td><td>STRING</td><td><p>Synthesis of the OLQC checks performed at the datastrip level (Attitude_Quality_Indicator)</p></td></tr><tr><td>GRANULE_ID</td><td>STRING</td><td><p>Unique identifier of the granule PDI (PDI_ID)</p></td></tr><tr><td>HIGH_PROBA_CLOUDS_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as high probability clouds</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B1</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B1 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B2</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B2 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B3</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B3 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B4</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B4 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B5</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B5 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B6</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B6 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B7</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B7 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B8</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B8 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B8A</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B8a and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B9</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B9 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B10</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B10 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B11</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B11 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_AZIMUTH_ANGLE_B12</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence azimuth angle average for band B12 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B1</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B1 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B2</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B2 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B3</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B3 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B4</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B4 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B5</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B5 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B6</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B6 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B7</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B7 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B8</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B8 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B8A</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B8a and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B9</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B9 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B10</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B10 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B11</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B11 and for all detectors</p></td></tr><tr><td>MEAN_INCIDENCE_ZENITH_ANGLE_B12</td><td>DOUBLE</td><td><p>Mean value containing viewing incidence zenith angle average for band B12 and for all detectors</p></td></tr><tr><td>MEAN_SOLAR_AZIMUTH_ANGLE</td><td>DOUBLE</td><td><p>Mean value containing sun azimuth angle average for all bands and detectors</p></td></tr><tr><td>MEAN_SOLAR_ZENITH_ANGLE</td><td>DOUBLE</td><td><p>Mean value containing sun zenith angle average for all bands and detectors</p></td></tr><tr><td>MEDIUM_PROBA_CLOUDS_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as medium probability clouds</p></td></tr><tr><td>MGRS_TILE</td><td>STRING</td><td><p>US-Military Grid Reference System (MGRS) tile</p></td></tr><tr><td>NODATA_PIXEL_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of No Data pixels</p></td></tr><tr><td>NOT_VEGETATED_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as non-vegetated</p></td></tr><tr><td>PROCESSING_BASELINE</td><td>STRING</td><td><p>Configuration baseline used at the time of the product
+generation in terms of processor software version and major Ground
+Image Processing Parameters (GIPP) version</p></td></tr><tr><td>PRODUCT_ID</td><td>STRING</td><td><p>The full id of the original Sentinel-2 product</p></td></tr><tr><td>RADIATIVE_TRANSFER_ACCURACY</td><td>DOUBLE</td><td><p>Accuracy of radiative transfer model</p></td></tr><tr><td>RADIOMETRIC_QUALITY</td><td>STRING</td><td><p>Based on the OLQC reports contained in the Datastrips/QI_DATA with RADIOMETRIC_QUALITY checklist name</p></td></tr><tr><td>REFLECTANCE_CONVERSION_CORRECTION</td><td>DOUBLE</td><td><p>Earth-Sun distance correction factor</p></td></tr><tr><td>SATURATED_DEFECTIVE_PIXEL_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of saturated or defective pixels</p></td></tr><tr><td>SENSING_ORBIT_DIRECTION</td><td>STRING</td><td><p>Imaging orbit direction</p></td></tr><tr><td>SENSING_ORBIT_NUMBER</td><td>DOUBLE</td><td><p>Imaging orbit number</p></td></tr><tr><td>SENSOR_QUALITY</td><td>STRING</td><td><p>Synthesis of the OLQC checks performed at granule
+(Missing_Lines, Corrupted_ISP, and Sensing_Time) and datastrip
+(Degraded_SAD and Datation_Model) levels</p></td></tr><tr><td>SOLAR_IRRADIANCE_B1</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B1</p></td></tr><tr><td>SOLAR_IRRADIANCE_B2</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B2</p></td></tr><tr><td>SOLAR_IRRADIANCE_B3</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B3</p></td></tr><tr><td>SOLAR_IRRADIANCE_B4</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B4</p></td></tr><tr><td>SOLAR_IRRADIANCE_B5</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B5</p></td></tr><tr><td>SOLAR_IRRADIANCE_B6</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B6</p></td></tr><tr><td>SOLAR_IRRADIANCE_B7</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B7</p></td></tr><tr><td>SOLAR_IRRADIANCE_B8</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B8</p></td></tr><tr><td>SOLAR_IRRADIANCE_B8A</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B8a</p></td></tr><tr><td>SOLAR_IRRADIANCE_B9</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B9</p></td></tr><tr><td>SOLAR_IRRADIANCE_B10</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B10</p></td></tr><tr><td>SOLAR_IRRADIANCE_B11</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B11</p></td></tr><tr><td>SOLAR_IRRADIANCE_B12</td><td>DOUBLE</td><td><p>Mean solar exoatmospheric irradiance for band B12</p></td></tr><tr><td>SNOW_ICE_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as snow or ice</p></td></tr><tr><td>SPACECRAFT_NAME</td><td>STRING</td><td><p>Sentinel-2 spacecraft name: Sentinel-2A, Sentinel-2B</p></td></tr><tr><td>THIN_CIRRUS_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as thin cirrus clouds</p></td></tr><tr><td>UNCLASSIFIED_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of unclassified pixels</p></td></tr><tr><td>VEGETATION_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as vegetation</p></td></tr><tr><td>WATER_PERCENTAGE</td><td>DOUBLE</td><td><p>Percentage of pixels classified as water</p></td></tr><tr><td>WATER_VAPOUR_RETRIEVAL_ACCURACY</td><td>DOUBLE</td><td><p>Declared accuracy of the Water Vapor model</p></td></tr></table><p><b>Terms of Use</b><br><p>The use of Sentinel data is governed by the <a href="https://scihub.copernicus.eu/twiki/pub/SciHubWebPortal/TermsConditions/Sentinel_Data_Terms_and_Conditions.pdf">Copernicus
+Sentinel Data Terms and Conditions.</a></p><style>
+  table.eecat {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 13px;
+  }
+  table.eecat td, tr, th {
+  text-align: left; vertical-align: top;
+  border: 1px solid gray; padding: 3px;
+  }
+  td.nobreak { white-space: nowrap; }
+</style>
+  - keywords: ['copernicus', 'esa', 'eu', 'msi', 'reflectance', 'sentinel', 'sr']
+  - period: 0
+  - product_tags: ['msi', 'sr', 'reflectance']
+  - provider: European Union/ESA/Copernicus
+  - provider_url: https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/product-types/level-2a
+  - sample: https://mw1.google.com/ges/dd/images/COPERNICUS_S2_SR_sample.png
+  - source_tags: ['eu', 'esa', 'copernicus', 'sentinel']
+  - tags: ['copernicus', 'esa', 'eu', 'msi', 'reflectance', 'sentinel', 'sr']
+  - thumb: https://mw1.google.com/ges/dd/images/COPERNICUS_S2_SR_thumb.png
+  - title: Sentinel-2 MSI: MultiSpectral Instrument, Level-2A
+  - type_name: ImageCollection
+  - visualization_0_bands: B4,B3,B2
+  - visualization_0_max: 3000.0
+  - visualization_0_min: 0.0
+  - visualization_0_name: RGB
+
+--- COPERNICUS/S1_GRD ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- COPERNICUS/S2_CLOUD_PROBABILITY ---
+Type: IMAGE_COLLECTION
+Selected Properties:
+  - date_range: [1435017600000, 1647993600000]
+  - description: <p>The S2 cloud probability is created with the
+<a href="https://github.com/sentinel-hub/sentinel2-cloud-detector">sentinel2-cloud-detector</a>
+library (using <a href="https://github.com/microsoft/LightGBM">LightGBM</a>).
+All bands are upsampled using bilinear interpolation to 10m resolution
+before the gradient boost base algorithm is applied.  The resulting
+<code>0..1</code> floating point probability is scaled to <code>0..100</code> and stored as
+a UINT8.  Areas missing any or all of the bands are masked out.
+Higher values are more likely to be clouds or highly reflective surfaces
+(e.g. roof tops or snow).</p><p>Sentinel-2 is a wide-swath, high-resolution, multi-spectral
+imaging mission supporting Copernicus Land Monitoring studies,
+including the monitoring of vegetation, soil and water cover,
+as well as observation of inland waterways and coastal areas.</p><p>The Level-2 data can be found in the collection
+<a href="COPERNICUS_S2_SR">COPERNICUS/S2_SR</a>.  The Level-1B data can be found in the collection
+<a href="COPERNICUS_S2">COPERNICUS/S2</a>.  Additional metadata is available on assets in those
+collections.</p><p>See
+<a href="https://developers.google.com/earth-engine/tutorials/community/sentinel-2-s2cloudless">this tutorial</a>
+explaining how to apply the cloud mask.</p><p><b>Provider: <a href="https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/product-types/level-1c">European Union/ESA/Copernicus/SentinelHub</a></b><br><p><b>Revisit Interval</b><br>
+  5 days
+</p><p><b>Bands</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Description</th></tr><tr><td>probability</td><td><p>Probability that the pixel is cloudy.</p></td></tr></table><p><b>Terms of Use</b><br><p>The use of Sentinel data is governed by the <a href="https://scihub.copernicus.eu/twiki/pub/SciHubWebPortal/TermsConditions/Sentinel_Data_Terms_and_Conditions.pdf">Copernicus
+Sentinel Data Terms and Conditions.</a></p><style>
+  table.eecat {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 13px;
+  }
+  table.eecat td, tr, th {
+  text-align: left; vertical-align: top;
+  border: 1px solid gray; padding: 3px;
+  }
+  td.nobreak { white-space: nowrap; }
+</style>
+  - keywords: ['cloud', 'copernicus', 'esa', 'eu', 'msi', 'radiance', 'sentinel', 'sentinelhub']
+  - period: 0
+  - product_tags: ['msi', 'radiance', 'cloud']
+  - provider: European Union/ESA/Copernicus/SentinelHub
+  - provider_url: https://earth.esa.int/web/sentinel/user-guides/sentinel-2-msi/product-types/level-1c
+  - sample: https://mw1.google.com/ges/dd/images/COPERNICUS_S2_CLOUD_PROBABILITIES_sample.png
+  - source_tags: ['eu', 'esa', 'copernicus', 'sentinel', 'sentinelhub']
+  - tags: ['cloud', 'copernicus', 'esa', 'eu', 'msi', 'radiance', 'sentinel', 'sentinelhub']
+  - thumb: https://mw1.google.com/ges/dd/images/COPERNICUS_S2_CLOUD_PROBABILITIES_thumb.png
+  - title: Sentinel-2: Cloud Probability
+  - type_name: ImageCollection
+  - visualization_0_bands: probability
+  - visualization_0_max: 100.0
+  - visualization_0_min: 0.0
+  - visualization_0_name: RGB
+
+--- GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- GOOGLE/DYNAMICWORLD/V1 ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- JAXA/ALOS/AW3D30/V4_1 ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- NASA/NASADEM_HGT/001 ---
+Type: IMAGE
+Bands: elevation, num, swb
+Selected Properties:
+  - date_range: [950227200000, 951177600000]
+  - description: <p>NASADEM is a reprocessing of STRM data, with improved accuracy by incorporating auxiliary data
+from ASTER GDEM, ICESat GLAS, and PRISM datasets.</p><p>The most significant processing improvements involve void reduction through improved
+phase unwrapping and using ICESat GLAS data for control.</p><p>Documentation:</p><ul><li><a href="https://lpdaac.usgs.gov/documents/592/NASADEM_User_Guide_V1.pdf">User&#39;s Guide</a></li></ul><p><b>Provider: <a href="https://cmr.earthdata.nasa.gov/search/concepts/C1546314043-LPDAAC_ECS.html">NASA / USGS / JPL-Caltech</a></b><br><p><b>Bands</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Description</th></tr><tr><td>elevation</td><td><p>Integer heights in the merged void-free DEM files are relative to the
+EGM96 geoid (whereas the floating-point heights in the SRTM-only DEM files are relative to
+the WGS84 ellipsoid).</p></td></tr><tr><td>num</td><td><p>Index indicating the data source and the number of source scenes.</p><ul><li>0: Water in corrected SRTM water body data</li><li>1-23: SRTM 1-23 (max known is 23)</li><li>41-94: PRISM 1-50 (54 max polar, 37 max elsewhere)</li><li>110-160: GDEM3 (saturated at 50)</li><li>170-220: GDEM2 (saturated at 50)</li><li>231: SRTMv3 from GDEM3</li><li>232: SRTMv2 from GDEM3</li><li>233: SRTMv2 from GDEM2</li><li>234: SRTM-with-NGA-fill from GDEM2</li><li>241: NED from GDEM2 (USA)</li><li>242: NED from GDEM3 (USA)</li><li>243: CDED from GDEM2 (Canada)</li><li>244: CDED from GDEM3 (Canada)</li><li>245: Alaska from GDEM2 (Alaska)</li><li>246: Alaska from GDEM3 (Alaska)</li><li>250: Interpolation</li><li>251: Quad edge averaged where two neighboring quads disagreed (generally a GDEM error)</li><li>255: ERROR (if NUM IS MISSING - none known to exist)</li></ul></td></tr><tr><td>swb</td><td><p>Updated SRTM water body data</p><ul><li>0: Land</li><li>255: Water</li></ul></td></tr></table><p><b>Terms of Use</b><br><p>Unless otherwise noted, all NASA-produced data may be used for any purpose without
+prior permission. For more information and exceptions visit the
+<a href="https://earthdata.nasa.gov/collaborate/open-data-services-and-software/data-information-policy">NASA Data &amp; Information Policy page</a>.</p><p><b>Suggested citation(s)</b><ul><li><p>NASA JPL (2020). NASADEM Merged DEM Global 1 arc second V001 [Data set]. NASA EOSDIS Land
+Processes DAAC. Accessed 2020-12-30 from https://doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001</p></li></ul><style>
+  table.eecat {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 13px;
+  }
+  table.eecat td, tr, th {
+  text-align: left; vertical-align: top;
+  border: 1px solid gray; padding: 3px;
+  }
+  td.nobreak { white-space: nowrap; }
+</style>
+  - keywords: ['dem', 'elevation', 'geophysical', 'nasa', 'nasadem', 'srtm', 'topography', 'usgs']
+  - period: 0
+  - product_tags: ['nasadem', 'srtm', 'elevation', 'topography', 'dem', 'geophysical']
+  - provider: NASA / USGS / JPL-Caltech
+  - provider_url: https://cmr.earthdata.nasa.gov/search/concepts/C1546314043-LPDAAC_ECS.html
+  - sample: https://mw1.google.com/ges/dd/images/NASADEM_HGT_001_sample.png
+  - source_tags: ['nasa', 'usgs']
+  - tags: ['dem', 'elevation', 'geophysical', 'nasa', 'nasadem', 'srtm', 'topography', 'usgs']
+  - thumb: https://mw1.google.com/ges/dd/images/NASADEM_HGT_001_thumb.png
+  - title: NASADEM: NASA NASADEM Digital Elevation 30m
+  - type_name: Image
+  - visualization_0_bands: elevation
+  - visualization_0_gamma: 1.6
+  - visualization_0_max: 6000.0
+  - visualization_0_min: 0.0
+  - visualization_0_name: Elevation
+
+--- COPERNICUS/DEM/GLO30 ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- users/nlang/FCH_2020 ---
+Error fetching metadata: Asset "projects/earthengine-legacy/assets/users/nlang/FCH_2020" not found.
+
+--- UCSB-CHC/CHIRPS/V3/DAILY_SAT ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- NASA/GPM_L3/IMERG_V07 ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- ECMWF/ERA5_LAND/HOURLY ---
+Type: IMAGE_COLLECTION
+Selected Properties:
+  - date_range: [347155200000, 1640649600000]
+  - description: <p>ERA5-Land is a reanalysis dataset providing a consistent view of the evolution of land variables
+over several decades at an enhanced resolution compared to ERA5. ERA5-Land has been produced by
+replaying the land component of the ECMWF ERA5 climate reanalysis. Reanalysis combines model
+data with observations from across the world into a globally complete and consistent dataset
+using the laws of physics. Reanalysis produces data that goes several decades back in time,
+providing an accurate description of the climate of the past. This dataset includes all 50
+variables as available on CDS.</p><p>Please note that the convention for accumulations used in ERA5-Land differs with that for ERA5.
+The accumulations are treated the same as those in ERA-Interim or ERA-Interim/Land, i.e., they
+are accumulated from the beginning of the forecast to the end of the forecast step. This happens
+within every day and gets reset on midnight. The Earth Engine Data team added 19 additional bands,
+one for each of the accumulation bands, with the hourly values computed as the difference
+between two consecutive forecast steps.</p><p><b>Provider: <a href="https://cds.climate.copernicus.eu/cdsapp">Climate Data Store</a></b><br><p><b>Resolution</b><br>11132 meters
+</p><p><b>Cadence</b><br>
+  1 hour
+</p><p><b>Bands</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Description</th></tr><tr><td>dewpoint_temperature_2m</td><td><p>Temperature to which the air, at 2 metres above the surface of the Earth, would have to be
+cooled for saturation to occur. It is a measure of the humidity of the air. Combined with
+temperature and pressure, it can be used to calculate the relative humidity. 2m dew point
+temperature is calculated by interpolating between the lowest model level and the Earth&#39;s
+surface, taking account of the atmospheric conditions. Temperature measured in kelvin can be
+converted to degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>temperature_2m</td><td><p>Temperature of air at 2m above the surface of land, sea or in-land waters. 2m temperature is
+calculated by interpolating between the lowest model level and the Earth&#39;s surface, taking
+account of the atmospheric conditions. Temperature measured in kelvin can be converted to
+degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>skin_temperature</td><td><p>Temperature of the surface of the Earth. The skin temperature is the theoretical temperature
+that is required to satisfy the surface energy balance. It represents the temperature of the
+uppermost surface layer, which has no heat capacity and so can respond instantaneously to
+changes in surface fluxes. Skin temperature is calculated differently over land and sea.
+Temperature measured in kelvin can be converted to degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>soil_temperature_level_1</td><td><p>Temperature of the soil in layer 1 (0 - 7 cm) of the ECMWF Integrated Forecasting System. The
+surface is at 0 cm. Soil temperature is set at the middle of each layer, and heat transfer is
+calculated at the interfaces between them. It is assumed that there is no heat transfer out of
+the bottom of the lowest layer. Temperature measured in kelvin can be converted to degrees
+Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>soil_temperature_level_2</td><td><p>Temperature of the soil in layer 2 (7-28 cm) of the ECMWF Integrated Forecasting System.</p></td></tr><tr><td>soil_temperature_level_3</td><td><p>Temperature of the soil in layer 3 (28-100 cm) of the ECMWF Integrated Forecasting System.</p></td></tr><tr><td>soil_temperature_level_4</td><td><p>Temperature of the soil in layer 4 (100-289 cm) of the ECMWF Integrated Forecasting System.</p></td></tr><tr><td>lake_bottom_temperature</td><td><p>Temperature of water at the bottom of inland water bodies (lakes, reservoirs, rivers) and
+coastal waters. ECMWF implemented a lake model in May 2015 to represent the water temperature
+and lake ice of all the world’s major inland water bodies in the Integrated Forecasting System.
+The model keeps lake depth and surface area (or fractional cover) constant in time.</p></td></tr><tr><td>lake_ice_depth</td><td><p>The thickness of ice on inland water bodies (lakes, reservoirs and rivers) and coastal waters.
+The ECMWF Integrated Forecasting System (IFS) represents the formation and melting of ice on
+inland water bodies (lakes, reservoirs and rivers) and coastal water. A single ice layer is
+represented. This parameter is the thickness of that ice layer.</p></td></tr><tr><td>lake_ice_temperature</td><td><p>The temperature of the uppermost surface of ice on inland water bodies (lakes, reservoirs,
+rivers) and coastal waters. The ECMWF Integrated Forecasting System represents the formation
+and melting of ice on lakes. A single ice layer is represented. The temperature measured in
+kelvin can be converted to degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>lake_mix_layer_depth</td><td><p>The thickness of the upper most layer of an inland water body (lake, reservoirs, and rivers) or
+coastal waters that is well mixed and has a near constant temperature with depth (uniform
+distribution of temperature). The ECMWF Integrated Forecasting System represents inland water
+bodies with two layers in the vertical, the mixed layer above and the thermocline below.
+Thermoclines upper boundary is located at the mixed layer bottom, and the lower boundary at the
+lake bottom. Mixing within the mixed layer can occur when the density of the surface (and
+near-surface) water is greater than that of the water below. Mixing can also occur through the
+action of wind on the surface of the lake.</p></td></tr><tr><td>lake_mix_layer_temperature</td><td><p>The temperature of the upper most layer of inland water bodies (lakes, reservoirs and rivers)
+or coastal waters) that is well mixed. The ECMWF Integrated Forecasting System represents
+inland water bodies with two layers in the vertical, the mixed layer above and the thermocline
+below. Thermoclines upper boundary is located at the mixed layer bottom, and the lower boundary
+at the lake bottom. Mixing within the mixed layer can occur when the density of the surface
+(and near-surface) water is greater than that of the water below. Mixing can also occur through
+the action of wind on the surface of the lake. Temperature measured in kelvin can be converted
+to degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>lake_shape_factor</td><td><p>This parameter describes the way that temperature changes with depth in the thermocline layer
+of inland water bodies (lakes, reservoirs and rivers) and coastal waters. It is used to
+calculate the lake bottom temperature and other lake-related parameters. The ECMWF Integrated
+Forecasting System represents inland and coastal water bodies with two layers in the vertical,
+the mixed layer above and the thermocline below where temperature changes with depth.</p></td></tr><tr><td>lake_total_layer_temperature</td><td><p>The mean temperature of total water column in inland water bodies (lakes, reservoirs and
+rivers) and coastal waters. The ECMWF Integrated Forecasting System represents inland water
+bodies with two layers in the vertical, the mixed layer above and the thermocline below where
+temperature changes with depth. This parameter is the mean over the two layers. Temperature
+measured in kelvin can be converted to degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>snow_albedo</td><td><p>It is defined as the fraction of solar (shortwave) radiation reflected by the snow, across the
+solar spectrum, for both direct and diffuse radiation. It is a measure of the reflectivity of
+the snow covered grid cells. Values vary between 0 and 1. Typically, snow and ice have high
+reflectivity with albedo values of 0.8 and above.</p></td></tr><tr><td>snow_cover</td><td><p>It represents the fraction (0-1) of the cell / grid-box occupied by snow (similar to the cloud
+cover fields of ERA5).</p></td></tr><tr><td>snow_density</td><td><p>Mass of snow per cubic metre in the snow layer. The ECMWF Integrated Forecast System (IFS)
+model represents snow as a single additional layer over the uppermost soil level. The snow may
+cover all or part of the grid box.</p></td></tr><tr><td>snow_depth</td><td><p>Instantaneous grib-box average of the snow thickness on the ground (excluding snow on canopy).</p></td></tr><tr><td>snow_depth_water_equivalent</td><td><p>Depth of snow from the snow-covered area of a grid box. Its units are metres of water
+equivalent, so it is the depth the water would have if the snow melted and was spread evenly
+over the whole grid box. The ECMWF Integrated Forecast System represents snow as a single
+additional layer over the uppermost soil level. The snow may cover all or part of the grid box.</p></td></tr><tr><td>snowfall</td><td><p>Accumulated total snow that has fallen to the Earth&#39;s surface. It consists of snow due to the
+large-scale atmospheric flow (horizontal scales greater than around a few hundred metres) and
+convection where smaller scale areas (around 5km to a few hundred kilometres) of warm air rise.
+If snow has melted during the period over which this variable was accumulated, then it will be
+higher than the snow depth. This variable is the total amount of water accumulated from the
+beginning of the forecast time to the end of the forecast step. The units given measure the
+depth the water would have if the snow melted and was spread evenly over the grid box. Care
+should be taken when comparing model variables with observations, because observations are
+often local to a particular point in space and time, rather than representing averages over a
+model grid box and model time step.</p></td></tr><tr><td>snowmelt</td><td><p>Melting of snow averaged over the grid box (to find melt over snow, divide by snow fraction).
+This variable is accumulated from the beginning of the forecast time to the end of the forecast
+step.</p></td></tr><tr><td>temperature_of_snow_layer</td><td><p>This variable gives the temperature of the snow layer from the ground to the snow-air
+interface. The ECMWF Integrated Forecast System (IFS) model represents snow as a single
+additional layer over the uppermost soil level. The snow may cover all or part of the grid box.
+Temperature measured in kelvin can be converted to degrees Celsius (°C) by subtracting 273.15.</p></td></tr><tr><td>skin_reservoir_content</td><td><p>Amount of water in the vegetation canopy and/or in a thin layer on the soil. It represents the
+amount of rain intercepted by foliage, and water from dew. The maximum amount of &#39;skin
+reservoir content&#39; a grid box can hold depends on the type of vegetation, and may be zero.
+Water leaves the &#39;skin reservoir&#39; by evaporation.</p></td></tr><tr><td>volumetric_soil_water_layer_1</td><td><p>Volume of water in soil layer 1 (0 - 7 cm) of the ECMWF Integrated Forecasting System. The
+surface is at 0 cm. The volumetric soil water is associated with the soil texture (or
+classification), soil depth, and the underlying groundwater level.</p></td></tr><tr><td>volumetric_soil_water_layer_2</td><td><p>Volume of water in soil layer 2 (7 -28 cm) of the ECMWF Integrated Forecasting System.</p></td></tr><tr><td>volumetric_soil_water_layer_3</td><td><p>Volume of water in soil layer 3 (28-100 cm) of the ECMWF Integrated Forecasting System.</p></td></tr><tr><td>volumetric_soil_water_layer_4</td><td><p>Volume of water in soil layer 4 (100-289 cm) of the ECMWF Integrated Forecasting System.</p></td></tr><tr><td>forecast_albedo</td><td><p>Is a measure of the reflectivity of the Earth&#39;s surface. It is the fraction of solar
+(shortwave) radiation reflected by Earth&#39;s surface, across the solar spectrum, for both direct
+and diffuse radiation. Values are between 0 and 1. Typically, snow and ice have high
+reflectivity with albedo values of 0.8 and above, land has intermediate values between about
+0.1 and 0.4 and the ocean has low values of 0.1 or less. Radiation from the Sun (solar, or
+shortwave, radiation) is partly reflected back to space by clouds and particles in the
+atmosphere (aerosols) and some of it is absorbed. The rest is incident on the Earth&#39;s surface,
+where some of it is reflected. The portion that is reflected by the Earth&#39;s surface depends on
+the albedo. In the ECMWF Integrated Forecasting System (IFS), a climatological background
+albedo (observed values averaged over a period of several years) is used, modified by the model
+over water, ice and snow. Albedo is often shown as a percentage (%).</p></td></tr><tr><td>surface_latent_heat_flux</td><td><p>Exchange of latent heat with the surface through turbulent diffusion. This variables is
+accumulated from the beginning of the forecast time to the end of the forecast step. By model
+convention, downward fluxes are positive.</p></td></tr><tr><td>surface_net_solar_radiation</td><td><p>Amount of solar radiation (also known as shortwave radiation) reaching the surface of the
+Earth (both direct and diffuse) minus the amount reflected by the Earth&#39;s surface (which is
+governed by the albedo).Radiation from the Sun (solar, or shortwave, radiation) is partly
+reflected back to space by clouds and particles in the atmosphere (aerosols) and some of it is
+absorbed. The rest is incident on the Earth&#39;s surface, where some of it is reflected. The
+difference between downward and reflected solar radiation is the surface net solar radiation.
+This variable is accumulated from the beginning of the forecast time to the end of the forecast
+step. The units are joules per square metre (J m-2). To convert to watts per square metre
+(W m-2), the accumulated values should be divided by the accumulation period expressed in
+seconds. The ECMWF convention for vertical fluxes is positive downwards.</p></td></tr><tr><td>surface_net_thermal_radiation</td><td><p>Net thermal radiation at the surface. Accumulated field from the beginning of the forecast
+time to the end of the forecast step. By model convention downward fluxes are positive.</p></td></tr><tr><td>surface_sensible_heat_flux</td><td><p>Transfer of heat between the Earth&#39;s surface and the atmosphere through the effects of
+turbulent air motion (but excluding any heat transfer resulting from condensation or
+evaporation). The magnitude of the sensible heat flux is governed by the difference in
+temperature between the surface and the overlying atmosphere, wind speed and the surface
+roughness. For example, cold air overlying a warm surface would produce a sensible heat flux
+from the land (or ocean) into the atmosphere. This is a single level variable and it is
+accumulated from the beginning of the forecast time to the end of the forecast step. The units
+are joules per square metre (J m-2). To convert to watts per square metre (W m-2), the
+accumulated values should be divided by the accumulation period expressed in seconds. The ECMWF
+convention for vertical fluxes is positive downwards.</p></td></tr><tr><td>surface_solar_radiation_downwards</td><td><p>Amount of solar radiation (also known as shortwave radiation) reaching the surface of the
+Earth. This variable comprises both direct and diffuse solar radiation. Radiation from the Sun
+(solar, or shortwave, radiation) is partly reflected back to space by clouds and particles in
+the atmosphere (aerosols) and some of it is absorbed. The rest is incident on the Earth&#39;s
+surface (represented by this variable). To a reasonably good approximation, this variable is
+the model equivalent of what would be measured by a pyranometer (an instrument used for
+measuring solar radiation) at the surface. However, care should be taken when comparing model
+variables with observations, because observations are often local to a particular point in
+space and time, rather than representing averages over a model grid box and model time step.
+This variable is accumulated from the beginning of the forecast time to the end of the forecast
+step. The units are joules per square metre (J m-2). To convert to watts per square metre
+(W m-2), the accumulated values should be divided by the accumulation period expressed in
+seconds. The ECMWF convention for vertical fluxes is positive downwards.</p></td></tr><tr><td>surface_thermal_radiation_downwards</td><td><p>Amount of thermal (also known as longwave or terrestrial) radiation emitted by the atmosphere
+and clouds that reaches the Earth&#39;s surface. The surface of the Earth emits thermal radiation,
+some of which is absorbed by the atmosphere and clouds. The atmosphere and clouds likewise emit
+thermal radiation in all directions, some of which reaches the surface (represented by this
+variable). This variable is accumulated from the beginning of the forecast time to the end of
+the forecast step. The units are joules per square metre (J m-2). To convert to watts per
+square metre (W m-2), the accumulated values should be divided by the accumulation period
+expressed in seconds. The ECMWF convention for vertical fluxes is positive downwards.</p></td></tr><tr><td>evaporation_from_bare_soil</td><td><p>The amount of evaporation from bare soil at the top of the land surface. This variable is
+accumulated from the beginning of the forecast time to the end of the forecast step.</p></td></tr><tr><td>evaporation_from_open_water_surfaces_excluding_oceans</td><td><p>Amount of evaporation from surface water storage like lakes and inundated areas but excluding
+oceans. This variable is accumulated from the beginning of the forecast time to the end of the
+forecast step.</p></td></tr><tr><td>evaporation_from_the_top_of_canopy</td><td><p>The amount of evaporation from the canopy interception reservoir at the top of the canopy.
+This variable is accumulated from the beginning of the forecast time to the end of the forecast
+step.</p></td></tr><tr><td>evaporation_from_vegetation_transpiration</td><td><p>Amount of evaporation from vegetation transpiration. This has the same meaning as root
+extraction i.e. the amount of water extracted from the different soil layers. This variable is
+accumulated from the beginning of the forecast time to the end of the forecast step.</p></td></tr><tr><td>potential_evaporation</td><td><p>Potential evaporation (pev) in the current ECMWF model is computed, by making a second call to
+the surface energy balance routine with the vegetation variables set to &quot;crops/mixed farming&quot;
+and assuming no stress from soil moisture. In other words, evaporation is computed for
+agricultural land as if it is well watered and assuming that the atmosphere is not affected by
+this artificial surface condition. The latter may not always be realistic. Although pev is
+meant to provide an estimate of irrigation requirements, the method can give unrealistic
+results in arid conditions due to too strong evaporation forced by dry air. This variable is
+accumulated from the beginning of the forecast time to the end of the forecast step.</p></td></tr><tr><td>runoff</td><td><p>Some water from rainfall, melting snow, or deep in the soil, stays stored in the soil.
+Otherwise, the water drains away, either over the surface (surface runoff), or under the ground
+(sub-surface runoff) and the sum of these two is simply called &#39;runoff&#39;. This variable is the
+total amount of water accumulated from the beginning of the forecast time to the end of the
+forecast step. The units of runoff are depth in metres. This is the depth the water would have
+if it were spread evenly over the grid box. Care should be taken when comparing model variables
+with observations, because observations are often local to a particular point rather than
+averaged over a grid square area. Observations are also often taken in different units, such as
+mm/day, rather than the accumulated metres produced here. Runoff is a measure of the
+availability of water in the soil, and can, for example, be used as an indicator of drought or
+flood. More information about how runoff is calculated is given in the IFS Physical Processes
+documentation.</p></td></tr><tr><td>snow_evaporation</td><td><p>Evaporation from snow averaged over the grid box (to find flux over snow, divide by snow
+fraction). This variable is accumulated from the beginning of the forecast time to the end of
+the forecast step.</p></td></tr><tr><td>sub_surface_runoff</td><td><p>Some water from rainfall, melting snow, or deep in the soil, stays stored in the soil.
+Otherwise, the water drains away, either over the surface (surface runoff), or under the ground
+(sub-surface runoff) and the sum of these two is simply called &#39;runoff&#39;. This variable is
+accumulated from the beginning of the forecast time to the end of the forecast step. The units
+of runoff are depth in metres. This is the depth the water would have if it were spread evenly
+over the grid box. Care should be taken when comparing model variables with observations,
+because observations are often local to a particular point rather than averaged over a grid
+square area. Observations are also often taken in different units, such as mm/day, rather than
+the accumulated metres produced here. Runoff is a measure of the availability of water in the
+soil, and can, for example, be used as an indicator of drought or flood. More information about
+how runoff is calculated is given in the IFS Physical Processes documentation.</p></td></tr><tr><td>surface_runoff</td><td><p>Some water from rainfall, melting snow, or deep in the soil, stays stored in the soil.
+Otherwise, the water drains away, either over the surface (surface runoff), or under the ground
+(sub-surface runoff) and the sum of these two is simply called &#39;runoff&#39;. This variable is the
+total amount of water accumulated from the beginning of the forecast time to the end of the
+forecast step. The units of runoff are depth in metres. This is the depth the water would have
+if it were spread evenly over the grid box. Care should be taken when comparing model variables
+with observations, because observations are often local to a particular point rather than
+averaged over a grid square area. Observations are also often taken in different units, such as
+mm/day, rather than the accumulated metres produced here. Runoff is a measure of the
+availability of water in the soil, and can, for example, be used as an indicator of drought or
+flood. More information about how runoff is calculated is given in the IFS Physical Processes
+documentation.</p></td></tr><tr><td>total_evaporation</td><td><p>Accumulated amount of water that has evaporated from the Earth&#39;s surface, including a
+simplified representation of transpiration (from vegetation), into vapour in the air above.
+This variable is accumulated from the beginning of the forecast to the end of the forecast
+step. The ECMWF Integrated Forecasting System convention is that downward fluxes are positive.
+Therefore, negative values indicate evaporation and positive values indicate condensation.</p></td></tr><tr><td>u_component_of_wind_10m</td><td><p>Eastward component of the 10m wind. It is the horizontal speed of air moving towards the east,
+at a height of ten metres above the surface of the Earth, in metres per second. Care should be
+taken when comparing this variable with observations, because wind observations vary on small
+space and time scales and are affected by the local terrain, vegetation and buildings that are
+represented only on average in the ECMWF Integrated Forecasting System. This variable can be
+combined with the V component of 10m wind to give the speed and direction of the horizontal 10m
+wind.</p></td></tr><tr><td>v_component_of_wind_10m</td><td><p>Northward component of the 10m wind. It is the horizontal speed of air moving towards the
+north, at a height of ten metres above the surface of the Earth, in metres per second. Care
+should be taken when comparing this variable with observations, because wind observations vary
+on small space and time scales and are affected by the local terrain, vegetation and buildings
+that are represented only on average in the ECMWF Integrated Forecasting System. This variable
+can be combined with the U component of 10m wind to give the speed and direction of the
+horizontal 10m wind.</p></td></tr><tr><td>surface_pressure</td><td><p>Pressure (force per unit area) of the atmosphere on the surface of land, sea and in-land
+water. It is a measure of the weight of all the air in a column vertically above the area of
+the Earth&#39;s surface represented at a fixed point. Surface pressure is often used in combination
+with temperature to calculate air density. The strong variation of pressure with altitude makes
+it difficult to see the low and high pressure systems over mountainous areas, so mean sea level
+pressure, rather than surface pressure, is normally used for this purpose. The units of this
+variable are Pascals (Pa). Surface pressure is often measured in hPa and sometimes is presented
+in the old units of millibars, mb (1 hPa = 1 mb = 100 Pa).</p></td></tr><tr><td>total_precipitation</td><td><p>Accumulated liquid and frozen water, including rain and snow, that falls to the Earth&#39;s
+surface. It is the sum of large-scale precipitation (that precipitation which is generated by
+large-scale weather patterns, such as troughs and cold fronts) and convective precipitation
+(generated by convection which occurs when air at lower levels in the atmosphere is warmer and
+less dense than the air above, so it rises). Precipitation variables do not include fog, dew or
+the precipitation that evaporates in the atmosphere before it lands at the surface of the
+Earth. This variable is accumulated from the beginning of the forecast time to the end of the
+forecast step. The units of precipitation are depth in metres. It is the depth the water would
+have if it were spread evenly over the grid box. Care should be taken when comparing model
+variables with observations, because observations are often local to a particular point in
+space and time, rather than representing averages over a model grid box and model time step.</p></td></tr><tr><td>leaf_area_index_high_vegetation</td><td><p>One-half of the total green leaf area per unit horizontal ground surface area for high
+vegetation type.</p></td></tr><tr><td>leaf_area_index_low_vegetation</td><td><p>One-half of the total green leaf area per unit horizontal ground surface area for low
+vegetation type.</p></td></tr><tr><td>snowfall_hourly</td><td><p>Same as &#39;snowfall&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>snowmelt_hourly</td><td><p>Same as &#39;snowmelt&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>surface_latent_heat_flux_hourly</td><td><p>Same as &#39;surface_latent_heat_flux&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>surface_net_solar_radiation_hourly</td><td><p>Same as &#39;surface_net_solar_radiation&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>surface_net_thermal_radiation_hourly</td><td><p>Same as &#39;surface_net_thermal_radiation&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>surface_sensible_heat_flux_hourly</td><td><p>Same as &#39;surface_sensible_heat_flux&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>surface_solar_radiation_downwards_hourly</td><td><p>Same as &#39;surface_solar_radiation_downwards&#39; except not accumulated and
+only for the given forecast step.</p></td></tr><tr><td>surface_thermal_radiation_downwards_hourly</td><td><p>Same as &#39;surface_thermal_radiation_downwards&#39; except not accumulated and
+only for the given forecast step.</p></td></tr><tr><td>evaporation_from_bare_soil_hourly</td><td><p>Same as &#39;evaporation_from_bare_soil&#39; except not accumulated and
+only for the given forecast step.</p></td></tr><tr><td>evaporation_from_open_water_surfaces_excluding_oceans_hourly</td><td><p>Same as &#39;evaporation_from_open_water_surfaces_excluding_oceans&#39; except not accumulated and
+only for the given forecast step.</p></td></tr><tr><td>evaporation_from_the_top_of_canopy_hourly</td><td><p>Same as &#39;evaporation_from_the_top_of_canopy&#39; except not accumulated and
+only for the given forecast step.</p></td></tr><tr><td>evaporation_from_vegetation_transpiration_hourly</td><td><p>Same as &#39;evaporation_from_vegetation_transpiration&#39; except not accumulated and
+only for the given forecast step.</p></td></tr><tr><td>potential_evaporation_hourly</td><td><p>Same as &#39;potential_evaporation&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>runoff_hourly</td><td><p>Same as &#39;runoff&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>snow_evaporation_hourly</td><td><p>Same as &#39;snow_evaporation&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>sub_surface_runoff_hourly</td><td><p>Same as &#39;sub_surface_runoff&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>surface_runoff_hourly</td><td><p>Same as &#39;surface_runoff&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>total_evaporation_hourly</td><td><p>Same as &#39;total_evaporation&#39; except not accumulated and only for the given forecast step.</p></td></tr><tr><td>total_precipitation_hourly</td><td><p>Same as &#39;total_precipitation&#39; except not accumulated and only for the given forecast step.</p></td></tr></table><p><b>Image Properties</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Description</th></tr><tr><td>hour</td><td>INT</td><td><p>Hour of the day</p></td></tr></table><p><sup>ERA5-Land data is available from 1981 to three months from real-time. More information
+can be found at the <a href="https://cds.climate.copernicus.eu">Copernicus Climate Data Store</a>.</sup><p><b>Terms of Use</b><br><p>Please acknowledge the use of ERA5-Land as stated in the
+<a href="https://apps.ecmwf.int/datasets/licences/copernicus/">Copernicus C3S/CAMS License agreement</a>:</p><ul><li><p>5.1.2 Where the Licensee communicates or distributes Copernicus Products to the public, the
+Licensee shall inform the recipients of the source by using the following or any similar notice:
+&#39;Generated using Copernicus Climate Change Service Information [Year]&#39;.</p></li><li><p>5.1.3 Where the Licensee makes or contributes to a publication or distribution containing
+adapted or modified Copernicus Products, the Licensee shall provide the following or any similar
+notice: &#39;Contains modified Copernicus Climate Change Service Information [Year]&#39;;</p></li></ul><p>Any such publication or distribution covered by clauses 5.1.1 and 5.1.2 shall state that neither
+the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus
+Information or Data it contains.</p><p><b>Suggested citation(s)</b><ul><li><p>Mu&ntilde;oz Sabater, J., (2019): ERA5-Land hourly data from 1981 to present. Copernicus Climate
+Change Service (C3S) Climate Data Store (CDS). (&lt;date of access&gt;),
+<a href="https://doi.org/10.24381/cds.e2161bac">doi:10.24381/cds.e2161bac</a></p></li></ul><style>
+  table.eecat {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 13px;
+  }
+  table.eecat td, tr, th {
+  text-align: left; vertical-align: top;
+  border: 1px solid gray; padding: 3px;
+  }
+  td.nobreak { white-space: nowrap; }
+</style>
+  - keywords: ['cds', 'climate', 'copernicus', 'ecmwf', 'era5-land', 'evaporation', 'heat', 'lakes', 'precipitation', 'pressure', 'radiation', 'reanalysis', 'runoff', 'snow', 'soil_water', 'temperature', 'vegetation', 'wind']
+  - period: 0
+  - product_tags: ['temperature', 'lakes', 'snow', 'soil_water', 'radiation', 'heat', 'evaporation', 'runoff', 'wind', 'pressure', 'precipitation', 'vegetation', 'climate']
+  - provider: Climate Data Store
+  - provider_url: https://cds.climate.copernicus.eu/cdsapp
+  - sample: https://mw1.google.com/ges/dd/images/ERA5_LAND_sample.png
+  - source_tags: ['ecmwf', 'cds', 'copernicus', 'era5-land', 'reanalysis']
+  - tags: ['cds', 'climate', 'copernicus', 'ecmwf', 'era5-land', 'evaporation', 'heat', 'lakes', 'precipitation', 'pressure', 'radiation', 'reanalysis', 'runoff', 'snow', 'soil_water', 'temperature', 'vegetation', 'wind']
+  - title: ERA5-Land Hourly - ECMWF Climate Reanalysis
+  - type_name: ImageCollection
+  - visualization_0_bands: temperature_2m
+  - visualization_0_max: 320.0
+  - visualization_0_min: 250.0
+  - visualization_0_name: Air temperature [K] at 2m height
+  - visualization_0_palette: #000080,#0000D9,#4000FF,#8000FF,#0080FF,#00FFFF,#00FF80,#80FF00,#DAFF00,#FFFF00,#FFF500,#FFDA00,#FFB000,#FFA400,#FF4F00,#FF2500,#FF0A00,#FF00FF
+  - visualization_1_bands: total_precipitation
+  - visualization_1_max: 0.1
+  - visualization_1_min: 0.0
+  - visualization_1_name: Total precipitation in m
+  - visualization_1_palette: #FFFFFF,#00FFFF,#0080FF,#DA00FF,#FFA400,#FF0000
+  - visualization_2_bands: surface_pressure
+  - visualization_2_max: 1150.0
+  - visualization_2_min: 500.0
+  - visualization_2_name: Surface pressure
+  - visualization_2_palette: #01FFFF,#058BFF,#0600FF,#DF00FF,#FF00FF,#FF8C00,#FF8C00
+  - visualization_3_bands: u_component_of_wind_10m
+  - visualization_3_max: 30.0
+  - visualization_3_min: 0.0
+  - visualization_3_name: u-component of wind at 10m
+  - visualization_3_palette: #FFFFFF,#FFFF71,#DEFF00,#9EFF00,#77B038,#007E55,#005F51,#004B51,#013A7B,#023AAD
+
+--- MODIS/062/MCD18A1 ---
+Type: IMAGE_COLLECTION
+Properties: None found.
+
+--- --- ANTHROPOGENIC / SETTLEMENT MASK --- ---
+Error fetching metadata: Asset "projects/earthengine-public/assets/--- ANTHROPOGENIC / SETTLEMENT MASK ---" not found.
+
+--- NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG ---
+Type: IMAGE_COLLECTION
+Selected Properties:
+  - date_range: [1388534400000, 1638316800000]
+  - description: <p>Monthly average radiance composite images using nighttime data from the
+Visible Infrared Imaging Radiometer Suite (VIIRS) Day/Night Band (DNB).</p><p>As these data are composited monthly, there are many areas of the globe
+where it is impossible to get good quality data coverage for that month.
+This can be due to cloud cover, especially in the tropical regions, or due
+to solar illumination, as happens toward the poles in their respective
+summer months. Therefore it is recommended that users of these data utilize
+the &#39;cf_cvg&#39; band and not assume a value of zero in the average radiance
+image means that no lights were observed.</p><p>Cloud cover is determined using the VIIRS Cloud
+Mask product (VCM). In addition, data near the edges of the swath are not
+included in the composites (aggregation zones 29-32). Version 1 has NOT
+been filtered to screen out lights from aurora, fires, boats, and other
+temporal lights. This separation is under development and will be included
+in a later version of this time series. Also in development is a method to
+separate lights from background (non-light) values.</p><p>This product is an alternative configuration of the VIIRS DNB using a
+procedure to correct for stray light. The correction procedure extends
+visible areas closer to the poles and improves dynamic range. It should be
+noted some artifacts are introduced due to the procedure used in twilight
+regions; see
+<a href="https://spie.org/Publications/Proceedings/Paper/10.1117/12.2023107">reference paper</a>
+for more details. This product excludes data
+impacted by cloud cover.</p><p><b>Provider: <a href="https://eogdata.mines.edu/download_dnb_composites.html">Earth Observation Group, Payne Institute for Public Policy, Colorado School of Mines</a></b><br><p><b>Resolution</b><br>463.83 meters
+</p><p><b>Cadence</b><br>
+  1 month
+</p><p><b>Bands</b><table class="eecat"><tr><th scope="col">Name</th><th scope="col">Description</th></tr><tr><td>avg_rad</td><td><p>Average DNB radiance values.</p></td></tr><tr><td>cf_cvg</td><td><p>Cloud-free coverages; the total number of observations that
+went into each pixel. This band can be used to identify areas with low
+numbers of observations where the quality is reduced.</p></td></tr></table><p><b>Terms of Use</b><br><p>Colorado School of Mines data, information, and products,
+regardless of the method of delivery,
+are not subject to copyright and carry no restrictions on their subsequent
+use by the public. Once obtained, they may be put to any lawful use. The
+forgoing data is in the public domain and is being provided without
+restriction on use and distribution.</p><style>
+  table.eecat {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 13px;
+  }
+  table.eecat td, tr, th {
+  text-align: left; vertical-align: top;
+  border: 1px solid gray; padding: 3px;
+  }
+  td.nobreak { white-space: nowrap; }
+</style>
+  - keywords: ['dnb', 'eog', 'lights', 'monthly', 'nighttime', 'noaa', 'stray-light', 'viirs', 'visible']
+  - period: 0
+  - period_mapping: [1388534400000, 1420070400000, 1420070400000, 1451606400000, 1451606400000, 1483228800000, 1483228800000, 1512172800000]
+  - product_tags: ['nighttime', 'visible', 'lights', 'dnb']
+  - provider: Earth Observation Group, Payne Institute for Public Policy, Colorado School of Mines
+  - provider_url: https://eogdata.mines.edu/download_dnb_composites.html
+  - sample: https://mw1.google.com/ges/dd/images/VIIRS_DNB_VCMSLCFG_sample.png
+  - source_tags: ['noaa', 'viirs', 'eog', 'monthly', 'stray-light']
+  - tags: ['dnb', 'eog', 'lights', 'monthly', 'nighttime', 'noaa', 'stray-light', 'viirs', 'visible']
+  - thumb: https://mw1.google.com/ges/dd/images/VIIRS_DNB_VCMSLCFG_thumb.png
+  - title: VIIRS Stray Light Corrected Nighttime Day/Night Band Composites Version 1
+  - type_name: ImageCollection
+  - visualization_0_bands: avg_rad
+  - visualization_0_max: 60.0
+  - visualization_0_min: 0.0
+  - visualization_0_name: Nighttime
+

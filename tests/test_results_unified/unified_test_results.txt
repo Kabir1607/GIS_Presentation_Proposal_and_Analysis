@@ -1,0 +1,44 @@
+=========================================================
+UNIFIED MULTI-SENSOR CLOUD PIPELINE TEST
+TARGET DATE: 1752537600000
+=========================================================
+
+--- REGION: 1_Pasighat_Lower_Dibang (10x10km Grid) ---
+[SENTINEL-2]
+ Baseline (No Mask, 30d): 100.0%
+ Track A (QA60, 30d): 75.0%
+ Track B (<60% Prob, 30d): 30.6%
+ -> Track C (Tuned): Threshold 20% at 45 days (96.5%)
+
+[LANDSAT 8/9]
+ Baseline (No Mask, 32d): 100.0%
+ Track A (CFMASK, 32d): 81.7%
+ Track B (<60% Prob, 32d): 80.8%
+ -> Track C (Tuned): Threshold 40% at 48 days (99.8%)
+
+--- REGION: 2_Tawang (10x10km Grid) ---
+[SENTINEL-2]
+ Baseline (No Mask, 30d): 100.0%
+ Track A (QA60, 30d): 100.0%
+ Track B (<60% Prob, 30d): 99.3%
+ -> Track C (Tuned): Threshold 20% at 15 days (96.0%)
+
+[LANDSAT 8/9]
+ Baseline (No Mask, 32d): 100.0%
+ Track A (CFMASK, 32d): 89.3%
+ Track B (<60% Prob, 32d): 87.8%
+ -> Track C (Tuned): Threshold 40% at 80 days (95.3%)
+
+--- REGION: 3_Ziro (10x10km Grid) ---
+[SENTINEL-2]
+ Baseline (No Mask, 30d): 100.0%
+ Track A (QA60, 30d): 99.5%
+ Track B (<60% Prob, 30d): 48.4%
+ -> Track C (Tuned): Threshold 80% at 45 days (96.5%)
+
+[LANDSAT 8/9]
+ Baseline (No Mask, 32d): 100.0%
+ Track A (CFMASK, 32d): 6.8%
+ Track B (<60% Prob, 32d): 5.7%
+ -> Track C (Tuned): Threshold 70% at 120 days (75.2%)
+

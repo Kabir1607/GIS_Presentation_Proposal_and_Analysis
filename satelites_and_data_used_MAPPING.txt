@@ -1,0 +1,36 @@
+================================================================================
+EARTH OBSERVATION & FOUNDATION DATASETS FOR LULC PIPELINE
+================================================================================
+
+--- PRIMARY OPTICAL SENSORS (10m - 30m) ---
+Landsat 8 Surface Reflectance (Tier 1):   LANDSAT/LC08/C02/T1_L2
+Landsat 9 Surface Reflectance (Tier 1):   LANDSAT/LC09/C02/T1_L2
+Sentinel-2 Surface Reflectance:           COPERNICUS/S2_SR_HARMONIZED
+
+--- PRIMARY RADAR SENSOR (10m) ---
+Sentinel-1 SAR Ground Range Detected:     COPERNICUS/S1_GRD
+
+--- CLOUD & QA MASKS ---
+Sentinel-2 Cloud Probability:             COPERNICUS/S2_CLOUD_PROBABILITY
+(Note: Landsat QA_PIXEL mask is built into the T1_L2 collections)
+
+--- FOUNDATION MODELS & EMBEDDINGS (10m) ---
+Google Satellite Embedding V1:            GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL
+Dynamic World V1 (Baseline Benchmark):    GOOGLE/DYNAMICWORLD/V1
+
+--- TOPOGRAPHY & STRUCTURE (10m - 30m) ---
+ALOS AW3D30 DEM:                          JAXA/ALOS/AW3D30/V4_1
+NASADEM:                                  NASA/NASADEM_HGT/001
+Copernicus GLO-30 DEM (Recommended):      COPERNICUS/DEM/GLO30
+ETH Global Canopy Height (2020):          users/nlang/FCH_2020
+
+--- CLIMATOLOGICAL CONTEXT (Regional Stratification) ---
+CHIRPS Daily Precipitation (~5.5km):      UCSB-CHC/CHIRPS/V3/DAILY_SAT
+GPM Hourly Precipitation (~11km):         NASA/GPM_L3/IMERG_V07
+ERA5-Land Hourly Solar Radiation (~11km): ECMWF/ERA5_LAND/HOURLY
+MODIS Downward Shortwave Rad. (1km):      MODIS/062/MCD18A1
+
+--- ANTHROPOGENIC / SETTLEMENT MASK ---
+VIIRS Nighttime Day/Night Band:           NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG
+
+================================================================================

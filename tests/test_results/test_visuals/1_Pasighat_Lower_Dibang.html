@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_76648cb5913aa250129bfec1790d1e39 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_76648cb5913aa250129bfec1790d1e39" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_76648cb5913aa250129bfec1790d1e39 = L.map(
+                "map_76648cb5913aa250129bfec1790d1e39",
+                {
+                    center: [28.06000701302022, 95.32008267543478],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8b96f274ce63dd3c12bba1f9076b734d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8b96f274ce63dd3c12bba1f9076b734d.addTo(map_76648cb5913aa250129bfec1790d1e39);
+        
+    
+            var tile_layer_7c8ef8d9f6deb1bdc19495c955203ce4 = L.tileLayer(
+                "https://earthengine.googleapis.com/v1/projects/gis-hub-464402/maps/c0e7678d01ee3808c7adf5d92639cbff-6cdbe7db9b5b6ba8002c331f8440549c/tiles/{z}/{x}/{y}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Map Data \u0026copy; Google Earth Engine",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7c8ef8d9f6deb1bdc19495c955203ce4.addTo(map_76648cb5913aa250129bfec1790d1e39);
+        
+    
+            var tile_layer_15c59d2d323907246c99498f5b5cb205 = L.tileLayer(
+                "https://earthengine.googleapis.com/v1/projects/gis-hub-464402/maps/2be53520b3e1d1dadebdd669d38d2471-f17d85f47d547d93e573d2ff0bed14c2/tiles/{z}/{x}/{y}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Map Data \u0026copy; Google Earth Engine",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_15c59d2d323907246c99498f5b5cb205.addTo(map_76648cb5913aa250129bfec1790d1e39);
+        
+    
+            var tile_layer_059a0eb8de30064656625f2c8c40e847 = L.tileLayer(
+                "https://earthengine.googleapis.com/v1/projects/gis-hub-464402/maps/daba0c71cf2e44866911b9d30c577888-c5a58d7b764d99b941c83be6b168910f/tiles/{z}/{x}/{y}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Map Data \u0026copy; Google Earth Engine",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_059a0eb8de30064656625f2c8c40e847.addTo(map_76648cb5913aa250129bfec1790d1e39);
+        
+    
+            var tile_layer_897a6d651bbf64a99a4f0613cf04dfab = L.tileLayer(
+                "https://earthengine.googleapis.com/v1/projects/gis-hub-464402/maps/1a82ec848cd8214efe86ad0ba1e55918-b4d173ed17cbeb270e240dccfd58f802/tiles/{z}/{x}/{y}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Map Data \u0026copy; Google Earth Engine",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_897a6d651bbf64a99a4f0613cf04dfab.addTo(map_76648cb5913aa250129bfec1790d1e39);
+        
+    
+            var layer_control_9cf0121971e53b611a9b6da535676b2e_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_8b96f274ce63dd3c12bba1f9076b734d,
+                },
+                overlays :  {
+                    "Baseline" : tile_layer_7c8ef8d9f6deb1bdc19495c955203ce4,
+                    "Track A (QA60)" : tile_layer_15c59d2d323907246c99498f5b5cb205,
+                    "Track B (\u003c 60%)" : tile_layer_059a0eb8de30064656625f2c8c40e847,
+                    "Track C (Tuned: 80%)" : tile_layer_897a6d651bbf64a99a4f0613cf04dfab,
+                },
+            };
+            let layer_control_9cf0121971e53b611a9b6da535676b2e = L.control.layers(
+                layer_control_9cf0121971e53b611a9b6da535676b2e_layers.base_layers,
+                layer_control_9cf0121971e53b611a9b6da535676b2e_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_76648cb5913aa250129bfec1790d1e39);
+
+        
+</script>
+</html>
